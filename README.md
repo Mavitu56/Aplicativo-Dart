@@ -1,16 +1,12 @@
-# teste
+# Aplicativo Dart / Flutter
 
-A new Flutter project.
+Projeto de estudo em **Flutter** (Dart SDK `>=3.1.3 <4.0.0`) para prática de construção de interfaces e uso de assets.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Como Executar
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
